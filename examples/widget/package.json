@@ -13,7 +13,7 @@
     "@rainbow-me/rainbowkit": "^2.1.7",
     "@tanstack/react-query": "^5.59.0",
     "cogo-toast": "^4.2.3",
-    "next": "14.2.15",
+    "next": "15.5.18",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "viem": "^2.21.19",
